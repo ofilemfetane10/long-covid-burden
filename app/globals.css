@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  --bg: #0a0812; --bg2: #100e1c; --surface: #151224; --surface2: #1a1830;
+  --border: #262240; --border2: #342e58;
+  --purple: #a78bfa; --purple-dim: #2d1f5e; --pink: #f472b6; --teal: #2dd4bf;
+  --red: #f87171; --amber: #fbbf24; --green: #34d399;
+  --text: #ede9fe; --text-mid: #9b91c8; --text-dim: #4a4270; --text-faint: #252040;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: 'Manrope', sans-serif; min-height: 100vh; }
+.mono { font-family: 'Fira Mono', monospace; }
+::-webkit-scrollbar { width: 4px; } ::-webkit-scrollbar-track { background: var(--bg); } ::-webkit-scrollbar-thumb { background: var(--border2); }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+.animate-in { animation: fadeIn 0.4s ease forwards; }
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; }
+.row { border-bottom: 1px solid var(--border); cursor: pointer; transition: background 0.1s; }
+.row:hover { background: var(--surface2); }
+.row.sel { background: var(--surface2); border-left: 3px solid var(--purple); }
+.lbl { font-family: 'Fira Mono'; font-size: 9px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-dim); }
+.badge { font-family: 'Fira Mono'; font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; padding: 2px 9px; border: 1px solid; border-radius: 999px; }
+.symptom-bar-track { height: 6px; background: var(--border); border-radius: 999px; overflow: hidden; }
+.symptom-bar-fill { height: 100%; border-radius: 999px; transition: width 0.6s ease; }
